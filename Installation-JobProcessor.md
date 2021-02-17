@@ -9,7 +9,7 @@ Official Documentation: https://www.coolorange.com/wiki/doku.php?id=powerjobs_pr
 + Autodesk Client Vault Professional {YEAR} (includes JobProcessor)
 + Autodesk Inventor (has to be started after installation once to complete registration, otherwise powerJobs is not able to use Inventor)
 + [powerJobs vXX for Vault {YEAR}](http://download.coolorange.com/)
-  + [Installation Guide](https://www.coolorange.com/wiki/doku.php?id=powerjobs:installation)
+  + [Installation Guide](https://www.coolorange.com/wiki/doku.php?id=powerjobs_processor:installation)
 + [powerVault vXX for Vault {YEAR} ](http://download.coolorange.com/) _(automatically installed with powerJobs)_
   + [Installation Guide](https://www.coolorange.com/wiki/doku.php?id=powervault:installation)
 

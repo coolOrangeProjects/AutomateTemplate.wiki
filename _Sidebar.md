@@ -23,4 +23,11 @@
 + [[Documents|Documents]]
 
 ### Documentation
-+ 
+
+#### Workstation
++ [[Installation - Workstation|Installation-Workstation]]
++ [[Configuration - Workstation|Configuration-Workstation]] 
+
+#### Job Processor Machine
++ [[Installation - Job Processor|Installation-JobProcessor]]
++ [[Configuration Job Processor|Configuration-JobProcessor]] 

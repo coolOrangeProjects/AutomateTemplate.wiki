@@ -22,16 +22,4 @@
 
 | Name | Role | Email | Notify | Username |
 | - | - | - | - | - |
-| Jakob Bertagnolli | Development | jakob.bertagnolli@coolorange.com | Budget | jakobbertagnolli |
-| René Diana | Developer | rene.diana@coolorange.com | Budget | dianarene |
 | Jordi Fabregat Junior| Development | jordi.fabregat.domenech@coolorange.com | Budget |JordiFabregatJunior
-| Jens Kieninger | Development | jens.kieninger@coolorange.com | Budget | kieninj |
-| Patrick Gruber | Development| patrick.gruber@coolorange.com | Budget | PatrickGrub |
-| Wiktor Nyckowski | Development | wiktor.nyckowski@coolorange.com | Budget | wnyckowski |
-| Dean Brisson | Development | dean.brisson@coolorange.com | Budget | deanbrisson |
-| Melissa Thomas | Development | melissa.thomas@coolorange.com | Budget | melfrmpsu |
-| Georg Schwienbacher | Project Management | georg.schwienbacher@coolorange.com | Budget | georgschwienbacher |
-| Konrad Leutenmayr | Sales | konrad.leutenmayr@coolorange.com | No | KonradLeutenmayr |
-| Marco Mirandola | Sales | marco.mirandola@coolorange.com | No | marcomirandola |
-| Nancy Cibotti | Sales | milt.capsimalis@coolorange.com | No | nancycibotti |
-| JC Davis | Sales | jc.davis@coolorange.com | No | |

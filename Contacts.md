@@ -29,4 +29,4 @@
 | Georg Schwienbacher | Project Management | georg.schwienbacher@coolorange.com | Budget | georgschwienbacher |
 | Konrad Leutenmayr | Sales | konrad.leutenmayr@coolorange.com | No | KonradLeutenmayr |	
 | Marco Mirandola | Sales | marco.mirandola@coolorange.com | No | marcomirandola |	
-| Nancy Cibotti | Sales | milt.capsimalis@coolorange.com | No | nancycibotti |	
+| Nancy Cibotti | Sales | nancy.cibotti@coolorange.com | No | nancycibotti |	

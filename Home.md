@@ -8,5 +8,4 @@
 
 #### Internal References
 
-- [Quote PDF]()
 - [Quote]()
